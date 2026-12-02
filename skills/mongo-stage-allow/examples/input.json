@@ -1,0 +1,13 @@
+{
+  "schema": [
+    "$match",
+    "$group",
+    "$project",
+    "$sort"
+  ],
+  "used": [
+    "$match",
+    "$group"
+  ],
+  "query": "pipeline match then group"
+}
